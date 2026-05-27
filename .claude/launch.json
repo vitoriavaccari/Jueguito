@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "snake-game",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": ["-c", "import http.server,os; os.chdir('/Users/vitoria.vaccari/Desktop/Jueguito'); http.server.HTTPServer(('',3456),http.server.SimpleHTTPRequestHandler).serve_forever()"],
+      "port": 3456
+    }
+  ]
+}
